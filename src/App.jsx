@@ -136,11 +136,8 @@ function LoginScreen({ setScreen, setUser }) {
   return (
     <div style={{ flex: 1, display: "flex", flexDirection: "column", background: B.bg, padding: "48px 24px 32px" }}>
       <div style={{ display: "flex", flexDirection: "column", alignItems: "center", marginBottom: 36 }}>
-        <div style={{ width: 68, height: 68, borderRadius: 20, background: B.primary, display: "flex", alignItems: "center", justifyContent: "center", marginBottom: 16, boxShadow: `0 8px 24px ${B.primary}44` }}>
-          <span style={{ fontSize: 32 }}>⚡</span>
-        </div>
-        <Logo size={26} />
-        <p style={{ margin: "6px 0 0", fontSize: 13, color: B.hint }}>{modo === "login" ? "Iniciá sesión en tu cuenta" : "Creá tu cuenta gratis"}</p>
+        <Logo size={38} />
+        <p style={{ margin: "10px 0 0", fontSize: 13, color: B.hint }}>{modo === "login" ? "Iniciá sesión en tu cuenta" : "Creá tu cuenta gratis"}</p>
       </div>
 
       <button onClick={handleGoogle} disabled={loading} style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 10, width: "100%", padding: "13px", borderRadius: 12, border: `1.5px solid ${B.border}`, background: B.bg, cursor: "pointer", fontSize: 14, fontWeight: 600, color: B.text, marginBottom: 20 }}>
@@ -179,10 +176,7 @@ function OnboardingScreen({ setScreen, setFiltro }) {
   return (
     <div style={{ flex: 1, display: "flex", flexDirection: "column", background: B.bg, padding: "48px 24px 32px" }}>
       <div style={{ flex: 1, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", textAlign: "center" }}>
-        <div style={{ width: 80, height: 80, borderRadius: 24, background: B.primary, display: "flex", alignItems: "center", justifyContent: "center", marginBottom: 20, boxShadow: `0 8px 24px ${B.primary}44` }}>
-          <span style={{ fontSize: 38 }}>⚡</span>
-        </div>
-        <Logo size={28} />
+        <Logo size={42} />
         <p style={{ margin: "10px 0 36px", fontSize: 15, color: B.muted, lineHeight: 1.6, maxWidth: 280 }}>Encontrá el profesional que necesitás o empezá a ofrecer tus servicios hoy.</p>
         <p style={{ margin: "0 0 16px", fontSize: 12, fontWeight: 700, color: B.hint, textTransform: "uppercase", letterSpacing: "0.8px" }}>¿Qué querés hacer?</p>
         <div style={{ display: "flex", flexDirection: "column", gap: 12, width: "100%" }}>
