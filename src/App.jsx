@@ -99,7 +99,7 @@ const Stars = ({ rating }) => (
 );
 
 const Logo = ({ size = 24 }) => (
-  <span style={{ fontSize: size, fontWeight: 800, color: B.text }}>
+  <span style={{ fontSize: size, fontWeight: 900, color: B.text, letterSpacing: "-1px", fontFamily: "system-ui, sans-serif" }}>
     Changa<span style={{ color: B.primary }}>24</span>
   </span>
 );
