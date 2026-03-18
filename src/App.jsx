@@ -2,17 +2,81 @@ import { useState } from "react";
 
 const CATEGORIAS = [
   { id: "todos", label: "Todos", icon: "◈" },
+  // Hogar
   { id: "plomero", label: "Plomero", icon: "🔧" },
   { id: "electricista", label: "Electricista", icon: "⚡" },
   { id: "gasista", label: "Gasista", icon: "🔥" },
   { id: "pintor", label: "Pintor", icon: "🖌" },
-  { id: "perros", label: "Paseador", icon: "🐕" },
-  { id: "limpieza", label: "Limpieza", icon: "🧹" },
-  { id: "cerrajero", label: "Cerrajero", icon: "🔑" },
-  { id: "mecanico", label: "Mecánico", icon: "🔩" },
+  { id: "albanil", label: "Albañil", icon: "🧱" },
   { id: "carpintero", label: "Carpintero", icon: "🪚" },
-  { id: "niñera", label: "Niñera", icon: "👶" },
+  { id: "cerrajero", label: "Cerrajero", icon: "🔑" },
+  { id: "herrero", label: "Herrero", icon: "⚙️" },
+  { id: "vidriero", label: "Vidriero", icon: "🪟" },
+  { id: "techista", label: "Techista", icon: "🏠" },
+  { id: "solador", label: "Solador", icon: "🪵" },
+  { id: "yesero", label: "Yesero", icon: "🏗️" },
+  { id: "climatizacion", label: "Aire / Calefacción", icon: "❄️" },
+  { id: "limpieza", label: "Limpieza", icon: "🧹" },
+  { id: "mudanzas", label: "Mudanzas", icon: "📦" },
   { id: "fletes", label: "Fletes", icon: "🚛" },
+  { id: "jardinero", label: "Jardinero", icon: "🌿" },
+  { id: "piletas", label: "Piletas", icon: "🏊" },
+  { id: "fumigador", label: "Fumigador", icon: "🐛" },
+  // Tecnología
+  { id: "informatico", label: "Informático", icon: "💻" },
+  { id: "programador", label: "Programador", icon: "👨‍💻" },
+  { id: "disenador", label: "Diseñador gráfico", icon: "🎨" },
+  { id: "camaras", label: "Cámaras seguridad", icon: "📹" },
+  { id: "redes", label: "Redes / WiFi", icon: "📶" },
+  // Vehículos
+  { id: "mecanico", label: "Mecánico", icon: "🔩" },
+  { id: "chapa", label: "Chapa y pintura", icon: "🚗" },
+  { id: "gomeria", label: "Gomería", icon: "🛞" },
+  { id: "lavadero", label: "Lavadero", icon: "🫧" },
+  { id: "remolcador", label: "Remolcador / Grúa", icon: "🚨" },
+  { id: "bateria", label: "Cambio de batería", icon: "🔋" },
+  // Salud y bienestar
+  { id: "medico", label: "Médico a domicilio", icon: "🩺" },
+  { id: "enfermero", label: "Enfermero", icon: "💉" },
+  { id: "psicologo", label: "Psicólogo", icon: "🧠" },
+  { id: "nutricionista", label: "Nutricionista", icon: "🥗" },
+  { id: "kinesiologo", label: "Kinesiólogo", icon: "🦴" },
+  { id: "masajes", label: "Masajes", icon: "💆" },
+  { id: "peluqueria", label: "Peluquería", icon: "✂️" },
+  { id: "maquilladora", label: "Maquilladora", icon: "💄" },
+  { id: "manicura", label: "Manicura / Uñas", icon: "💅" },
+  { id: "tatuajes", label: "Tatuajes", icon: "🖊️" },
+  // Educación
+  { id: "profesor", label: "Profesor particular", icon: "📚" },
+  { id: "idiomas", label: "Idiomas", icon: "🌍" },
+  { id: "musica", label: "Música", icon: "🎸" },
+  { id: "danza", label: "Danza / Baile", icon: "💃" },
+  { id: "coach", label: "Coach", icon: "🎯" },
+  { id: "entrenador", label: "Entrenador personal", icon: "🏋️" },
+  { id: "traductor", label: "Traductor", icon: "🗣️" },
+  // Mascotas
+  { id: "veterinario", label: "Veterinario", icon: "🐾" },
+  { id: "peluqueria_mascotas", label: "Peluquería mascotas", icon: "🐩" },
+  { id: "adiestramiento", label: "Adiestramiento", icon: "🦮" },
+  { id: "perros", label: "Paseador", icon: "🐕" },
+  // Eventos y creatividad
+  { id: "fotografia", label: "Fotografía", icon: "📷" },
+  { id: "catering", label: "Catering", icon: "🍽" },
+  { id: "dj", label: "DJ / Música eventos", icon: "🎧" },
+  { id: "animacion", label: "Animación infantil", icon: "🎪" },
+  { id: "decoracion", label: "Decoración eventos", icon: "🎊" },
+  // Finanzas y legales
+  { id: "contador", label: "Contador", icon: "📊" },
+  { id: "abogado", label: "Abogado", icon: "⚖️" },
+  { id: "escribano", label: "Escribano", icon: "📝" },
+  { id: "asesor", label: "Asesor financiero", icon: "💰" },
+  // Otros
+  { id: "niñera", label: "Niñera", icon: "👶" },
+  { id: "cuidado_mayores", label: "Cuidado de mayores", icon: "👴" },
+  { id: "delivery", label: "Delivery / Mandados", icon: "🛵" },
+  { id: "seguridad", label: "Seguridad / Portería", icon: "🛡️" },
+  { id: "sastre", label: "Sastre / Costura", icon: "🧵" },
+  { id: "zapatero", label: "Zapatero", icon: "👟" },
 ];
 
 const PROFESIONALES = [
@@ -200,45 +264,125 @@ function PerfilScreen({ setScreen, prof }) {
 }
 
 function RegistroScreen({ setScreen }) {
+  const [tipo, setTipo] = useState(null);
   const [step, setStep] = useState(1);
-  const [form, setForm] = useState({ nombre: "", cat: "plomero", zona: "", desc: "", precio: "", tel: "" });
+  const [form, setForm] = useState({ nombre: "", cat: "plomero", zona: "", desc: "", precio: "", tel: "", cuit: "", web: "", direccion: "", empresa: "" });
   const inp = { fontSize: 13, padding: "11px 12px", borderRadius: 12, border: "1.5px solid #e5e7eb", background: "#F8F9FA", color: "#1a1a2e", outline: "none", width: "100%", boxSizing: "border-box" };
   const set = (k, v) => setForm(f => ({ ...f, [k]: v }));
+  const totalSteps = 3;
+
+  if (!tipo) return (
+    <div style={{ flex: 1, overflowY: "auto", background: "#F8F9FA" }}>
+      <div style={{ background: "#fff", padding: "14px 20px 16px", borderBottom: "1px solid #e5e7eb" }}>
+        <button onClick={() => setScreen("home")} style={{ fontSize: 20, background: "transparent", border: "none", cursor: "pointer", color: "#1a1a2e", padding: "0 0 10px" }}>←</button>
+        <h2 style={{ margin: "0 0 4px", fontSize: 18, fontWeight: 700, color: "#1a1a2e" }}>Crear mi perfil</h2>
+        <p style={{ margin: 0, fontSize: 13, color: "#888" }}>¿Cómo querés registrarte?</p>
+      </div>
+      <div style={{ padding: "20px 16px", display: "flex", flexDirection: "column", gap: 14 }}>
+        <button onClick={() => setTipo("personal")} style={{ background: "#fff", border: "2px solid #e5e7eb", borderRadius: 18, padding: "20px", textAlign: "left", cursor: "pointer", transition: "border-color 0.2s" }}
+          onMouseEnter={e => e.currentTarget.style.borderColor = "#4F46E5"}
+          onMouseLeave={e => e.currentTarget.style.borderColor = "#e5e7eb"}>
+          <div style={{ fontSize: 36, marginBottom: 10 }}>👤</div>
+          <p style={{ margin: "0 0 6px", fontSize: 16, fontWeight: 700, color: "#1a1a2e" }}>Profesional independiente</p>
+          <p style={{ margin: 0, fontSize: 13, color: "#888", lineHeight: 1.5 }}>Ofrecés tus servicios de forma personal. Plomero, electricista, diseñador, etc.</p>
+          <div style={{ marginTop: 12, display: "flex", gap: 6, flexWrap: "wrap" }}>
+            {["Gratis", "Sin CUIT requerido", "Perfil personal"].map(t => (
+              <span key={t} style={{ fontSize: 11, background: "#EEF2FF", color: "#4F46E5", padding: "3px 8px", borderRadius: 6 }}>{t}</span>
+            ))}
+          </div>
+        </button>
+
+        <button onClick={() => setTipo("empresa")} style={{ background: "#fff", border: "2px solid #e5e7eb", borderRadius: 18, padding: "20px", textAlign: "left", cursor: "pointer" }}
+          onMouseEnter={e => e.currentTarget.style.borderColor = "#4F46E5"}
+          onMouseLeave={e => e.currentTarget.style.borderColor = "#e5e7eb"}>
+          <div style={{ fontSize: 36, marginBottom: 10 }}>🏢</div>
+          <p style={{ margin: "0 0 6px", fontSize: 16, fontWeight: 700, color: "#1a1a2e" }}>Empresa o negocio</p>
+          <p style={{ margin: 0, fontSize: 13, color: "#888", lineHeight: 1.5 }}>Registrás tu empresa con múltiples servicios, empleados y datos de negocio.</p>
+          <div style={{ marginTop: 12, display: "flex", gap: 6, flexWrap: "wrap" }}>
+            {["Badge empresa verificada", "Múltiples servicios", "Mayor visibilidad"].map(t => (
+              <span key={t} style={{ fontSize: 11, background: "#F0FDF4", color: "#065F46", padding: "3px 8px", borderRadius: 6 }}>{t}</span>
+            ))}
+          </div>
+        </button>
+      </div>
+    </div>
+  );
+
   return (
     <div style={{ flex: 1, overflowY: "auto", background: "#F8F9FA" }}>
       <div style={{ background: "#fff", padding: "14px 20px 16px", borderBottom: "1px solid #e5e7eb" }}>
-        <button onClick={() => step === 1 ? setScreen("home") : setStep(s => s - 1)} style={{ fontSize: 20, background: "transparent", border: "none", cursor: "pointer", color: "#1a1a2e", padding: "0 0 10px" }}>←</button>
-        <h2 style={{ margin: "0 0 4px", fontSize: 18, fontWeight: 700, color: "#1a1a2e" }}>Crear mi perfil</h2>
-        <p style={{ margin: "0 0 14px", fontSize: 12, color: "#888" }}>Paso {step} de 3</p>
+        <button onClick={() => step === 1 ? setTipo(null) : setStep(s => s - 1)} style={{ fontSize: 20, background: "transparent", border: "none", cursor: "pointer", color: "#1a1a2e", padding: "0 0 10px" }}>←</button>
+        <div style={{ display: "flex", alignItems: "center", gap: 8, marginBottom: 4 }}>
+          <span style={{ fontSize: 16 }}>{tipo === "personal" ? "👤" : "🏢"}</span>
+          <h2 style={{ margin: 0, fontSize: 18, fontWeight: 700, color: "#1a1a2e" }}>{tipo === "personal" ? "Profesional independiente" : "Empresa o negocio"}</h2>
+        </div>
+        <p style={{ margin: "0 0 14px", fontSize: 12, color: "#888" }}>Paso {step} de {totalSteps}</p>
         <div style={{ display: "flex", gap: 6 }}>
-          {[1, 2, 3].map(s => <div key={s} style={{ flex: 1, height: 4, borderRadius: 2, background: s <= step ? "#4F46E5" : "#e5e7eb" }} />)}
+          {Array.from({ length: totalSteps }).map((_, i) => (
+            <div key={i} style={{ flex: 1, height: 4, borderRadius: 2, background: i < step ? "#4F46E5" : "#e5e7eb" }} />
+          ))}
         </div>
       </div>
+
       <div style={{ padding: "16px" }}>
-        {step === 1 && (
-          <div style={{ background: "#fff", borderRadius: 16, padding: "16px", display: "flex", flexDirection: "column", gap: 12, border: "1.5px solid #e5e7eb" }}>
-            <p style={{ margin: "0 0 4px", fontSize: 15, fontWeight: 600, color: "#1a1a2e" }}>Datos personales</p>
-            <input style={inp} placeholder="Nombre completo" value={form.nombre} onChange={e => set("nombre", e.target.value)} />
-            <input style={inp} placeholder="Teléfono / WhatsApp" value={form.tel} onChange={e => set("tel", e.target.value)} type="tel" />
-            <select style={inp} value={form.cat} onChange={e => set("cat", e.target.value)}>
-              {CATEGORIAS.filter(c => c.id !== "todos").map(c => <option key={c.id} value={c.id}>{c.icon} {c.label}</option>)}
-            </select>
-            <input style={inp} placeholder="Zona donde trabajás (ej: Castelar, Morón)" value={form.zona} onChange={e => set("zona", e.target.value)} />
-          </div>
+        {tipo === "personal" && (
+          <>
+            {step === 1 && (
+              <div style={{ background: "#fff", borderRadius: 16, padding: "16px", display: "flex", flexDirection: "column", gap: 12, border: "1.5px solid #e5e7eb" }}>
+                <p style={{ margin: "0 0 4px", fontSize: 15, fontWeight: 600, color: "#1a1a2e" }}>Tus datos personales</p>
+                <input style={inp} placeholder="Nombre y apellido" value={form.nombre} onChange={e => set("nombre", e.target.value)} />
+                <input style={inp} placeholder="Teléfono / WhatsApp" value={form.tel} onChange={e => set("tel", e.target.value)} type="tel" />
+                <select style={inp} value={form.cat} onChange={e => set("cat", e.target.value)}>
+                  {CATEGORIAS.filter(c => c.id !== "todos").map(c => <option key={c.id} value={c.id}>{c.icon} {c.label}</option>)}
+                </select>
+                <input style={inp} placeholder="Zona donde trabajás (ej: Castelar, Morón)" value={form.zona} onChange={e => set("zona", e.target.value)} />
+              </div>
+            )}
+            {step === 2 && (
+              <div style={{ background: "#fff", borderRadius: 16, padding: "16px", display: "flex", flexDirection: "column", gap: 12, border: "1.5px solid #e5e7eb" }}>
+                <p style={{ margin: "0 0 4px", fontSize: 15, fontWeight: 600, color: "#1a1a2e" }}>Tu perfil profesional</p>
+                <textarea style={{ ...inp, minHeight: 100, resize: "none", lineHeight: 1.5 }} placeholder="Contá tu experiencia, años de trabajo, qué servicios ofrecés..." value={form.desc} onChange={e => set("desc", e.target.value)} />
+                <input style={inp} placeholder="Precio desde (ej: $8.000)" value={form.precio} onChange={e => set("precio", e.target.value)} />
+                <div style={{ background: "#EEF2FF", borderRadius: 10, padding: 12, fontSize: 12, color: "#4F46E5" }}>
+                  💡 Los perfiles con descripción completa reciben 3x más consultas.
+                </div>
+              </div>
+            )}
+          </>
         )}
-        {step === 2 && (
-          <div style={{ background: "#fff", borderRadius: 16, padding: "16px", display: "flex", flexDirection: "column", gap: 12, border: "1.5px solid #e5e7eb" }}>
-            <p style={{ margin: "0 0 4px", fontSize: 15, fontWeight: 600, color: "#1a1a2e" }}>Tu perfil profesional</p>
-            <textarea style={{ ...inp, minHeight: 100, resize: "none", lineHeight: 1.5 }} placeholder="Describí tu experiencia y servicios..." value={form.desc} onChange={e => set("desc", e.target.value)} />
-            <input style={inp} placeholder="Precio desde (ej: $8.000)" value={form.precio} onChange={e => set("precio", e.target.value)} />
-          </div>
+
+        {tipo === "empresa" && (
+          <>
+            {step === 1 && (
+              <div style={{ background: "#fff", borderRadius: 16, padding: "16px", display: "flex", flexDirection: "column", gap: 12, border: "1.5px solid #e5e7eb" }}>
+                <p style={{ margin: "0 0 4px", fontSize: 15, fontWeight: 600, color: "#1a1a2e" }}>Datos de la empresa</p>
+                <input style={inp} placeholder="Nombre de la empresa" value={form.empresa} onChange={e => set("empresa", e.target.value)} />
+                <input style={inp} placeholder="CUIT" value={form.cuit} onChange={e => set("cuit", e.target.value)} />
+                <input style={inp} placeholder="Teléfono de contacto" value={form.tel} onChange={e => set("tel", e.target.value)} type="tel" />
+                <input style={inp} placeholder="Dirección física" value={form.direccion} onChange={e => set("direccion", e.target.value)} />
+                <input style={inp} placeholder="Sitio web (opcional)" value={form.web} onChange={e => set("web", e.target.value)} />
+              </div>
+            )}
+            {step === 2 && (
+              <div style={{ background: "#fff", borderRadius: 16, padding: "16px", display: "flex", flexDirection: "column", gap: 12, border: "1.5px solid #e5e7eb" }}>
+                <p style={{ margin: "0 0 4px", fontSize: 15, fontWeight: 600, color: "#1a1a2e" }}>Servicios y descripción</p>
+                <select style={inp} value={form.cat} onChange={e => set("cat", e.target.value)}>
+                  {CATEGORIAS.filter(c => c.id !== "todos").map(c => <option key={c.id} value={c.id}>{c.icon} {c.label}</option>)}
+                </select>
+                <input style={inp} placeholder="Zona de cobertura (ej: GBA Oeste, CABA)" value={form.zona} onChange={e => set("zona", e.target.value)} />
+                <textarea style={{ ...inp, minHeight: 100, resize: "none", lineHeight: 1.5 }} placeholder="Describí los servicios que ofrece tu empresa..." value={form.desc} onChange={e => set("desc", e.target.value)} />
+                <input style={inp} placeholder="Precio desde (ej: $15.000)" value={form.precio} onChange={e => set("precio", e.target.value)} />
+              </div>
+            )}
+          </>
         )}
+
         {step === 3 && (
           <div style={{ background: "#fff", borderRadius: 16, padding: "16px", border: "1.5px solid #e5e7eb" }}>
             <p style={{ margin: "0 0 16px", fontSize: 15, fontWeight: 600, color: "#1a1a2e" }}>Elegí tu plan</p>
             {[
               { nombre: "Gratis", precio: "$0/mes", items: ["Perfil básico", "Aparecés en búsquedas", "Hasta 5 fotos"], destacado: false },
-              { nombre: "Destacado", precio: "$6.000/mes", items: ["Todo lo de Gratis", "Aparecés primero", "Badge verificado", "Estadísticas de visitas"], destacado: true },
+              { nombre: "Destacado", precio: tipo === "empresa" ? "$12.000/mes" : "$6.000/mes", items: ["Todo lo de Gratis", "Aparecés primero", `Badge ${tipo === "empresa" ? "empresa" : "profesional"} verificado`, "Estadísticas de visitas", ...(tipo === "empresa" ? ["Múltiples servicios", "Panel de empresa"] : [])], destacado: true },
             ].map(plan => (
               <div key={plan.nombre} style={{ borderRadius: 12, padding: "14px", marginBottom: 10, border: `${plan.destacado ? "2px" : "1.5px"} solid ${plan.destacado ? "#4F46E5" : "#e5e7eb"}`, background: plan.destacado ? "#EEF2FF" : "#F8F9FA" }}>
                 {plan.destacado && <span style={{ fontSize: 10, background: "#4F46E5", color: "white", padding: "2px 8px", borderRadius: 6, marginBottom: 8, display: "inline-block" }}>Más popular</span>}
@@ -251,7 +395,8 @@ function RegistroScreen({ setScreen }) {
             ))}
           </div>
         )}
-        {step < 3
+
+        {step < totalSteps
           ? <button onClick={() => setStep(s => s + 1)} style={{ width: "100%", marginTop: 12, padding: "14px", borderRadius: 14, border: "none", background: "#4F46E5", color: "white", cursor: "pointer", fontSize: 15, fontWeight: 700 }}>Continuar →</button>
           : <button onClick={() => setScreen("exito")} style={{ width: "100%", marginTop: 12, padding: "14px", borderRadius: 14, border: "none", background: "#10B981", color: "white", cursor: "pointer", fontSize: 15, fontWeight: 700 }}>Crear mi perfil gratis</button>
         }
